@@ -1,0 +1,6 @@
+{
+  "name": "SHOKH — Modern Lifestyle & Fashion eCommerce",
+  "description": "SHOKH is a full-stack eCommerce storefront and admin platform optimized for Bangladesh with BDT pricing, local delivery zones, multi-gateway checkout, and real-time inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

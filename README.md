@@ -1,11 +1,28 @@
-<div align="center">
+# SHOKH — Full-Stack eCommerce Platform
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Modern, responsive, full-stack eCommerce storefront and admin console optimized for Bangladesh (`BDT ৳`, local divisions/districts, bKash, Nagad, SSLCommerz, Card, and Cash on Delivery).
 
-  <h1>Built with AI Studio</h2>
+## Architecture
+- **Frontend**: React 19, TypeScript, Tailwind CSS v4, Lucide Icons
+- **Backend**: Node.js + Express (`server.ts`, `server/routes.ts`, `server/security.ts`)
+- **Database**: Persistent SQLite relational schema (`server/db.ts` via built-in `node:sqlite`) stored at `./data/shokh.db`
+- **SEO**: Dynamic `/sitemap.xml`, `/robots.txt`, Open Graph tags, and Schema.org JSON-LD
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Local Development & Production Build
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and configure any optional secrets (`ADMIN_PASSCODE`, `SESSION_SECRET`, `SSLCOMMERZ_*`, `BKASH_*`, `NAGAD_*`).
+3. Start development server on port 3000:
+   ```bash
+   npm run dev
+   ```
+4. Build and run in production:
+   ```bash
+   npm run build
+   NODE_ENV=production npm start
+   ```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## First-Run Super Admin Setup
+Visit `/admin`. When `ADMIN_PASSCODE` is unset and no administrator exists yet, the inline **Claim Super Admin Access** form lets you register the first Super Admin account securely and locks itself afterward.
